@@ -24,5 +24,6 @@ showInfo() - Returns details of account number, account name, and balance.
 
 BankAcountDecorator must be an interface.
 
-## UML DIAGRAM
+## UML Diagram
+![Decorator_UML.png](Decorator_UML.png)
 
